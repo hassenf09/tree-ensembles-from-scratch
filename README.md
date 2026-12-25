@@ -1,7 +1,7 @@
 # Decision Trees from Scratch & Tree Ensemble Benchmark
 
 A clean, reproducible Python implementation demonstrating the mathematical foundations of decision tree learning—Shannon entropy, dataset partitioning, and information gain—alongside a cross-validated benchmark comparing **Single Decision Trees**, **Random Forests (bagging)**, and **XGBoost (gradient boosting)**.
-
+![Model Comparison: ROC Curves and Top 10 Feature Importances](figures/model_comparison_300dpi.png)
 ## Mathematical Foundation
 
 At each internal node containing target labels $y$, purity is measured via binary Shannon entropy:
